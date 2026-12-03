@@ -10,9 +10,14 @@ def calcular_compromiso(duracion, clics):
         return "Medio"
 
 # Matriz inicial: [ID del Cliente, Duración (segundos), Número de clics]
-sesiones = [,  # Alto (> 180s y > 8 clics),    # Bajo (< 60s),   # Medio (caso intermedio),   # Bajo (< 3 clics),   # Alto (> 180s y > 8 clics)
-    [106, 95, 4]     # Medio (caso intermedio)
-]
+sesiones = []
+sesiones.append([101, 210, 12])  # Alto (> 180s y > 8 clics)
+sesiones.append([102, 45, 5])    # Bajo (< 60s)
+sesiones.append([103, 120, 6])   # Medio (caso intermedio)
+sesiones.append([104, 200, 2])   # Bajo (< 3 clics)
+sesiones.append([105, 195, 10])  # Alto (> 180s y > 8 clics)
+sesiones.append([106, 95, 4])    # Medio (caso intermedio)
+
 
 # Generación del informe final
 print("--- INFORME DE COMPROMISO DE CLIENTES ---")
